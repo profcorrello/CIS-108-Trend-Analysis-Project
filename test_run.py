@@ -6,7 +6,7 @@ months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
           "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
 # get revenue and labor costs from the recently edited CSV files
-revenue_df = pd.read_csv('/home/clayc/projects/test_data/trend_analysis/montly_revenue_2025.csv')
+revenue_df = pd.read_csv('/home/clayc/projects/test_data/trend_analysis/monthly_revenue_2025.csv')
 labor_costs_df = pd.read_csv('/home/clayc/projects/test_data/trend_analysis/monthly_labor_costs_2025.csv')
 
 revenue = revenue_df['Revenue_USD'].tolist()
